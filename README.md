@@ -1,6 +1,6 @@
 ### Hi, I'm Vitor 👋
 
-**Analytics Engineer with strong Data Engineering experience** · Natal, Brazil (UTC-3) · open to remote roles
+**Analytics Engineer with strong Data Engineering experience** · Brazil (UTC-3) · open to remote roles
 
 I take data from messy sources to tested models and dashboards that are understood at a glance — designed in Figma, built for decisions. LLM agents (Claude Code, Gemini) automate the repetitive parts.
 
