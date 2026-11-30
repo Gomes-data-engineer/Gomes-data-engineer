@@ -8,10 +8,15 @@ I take data from messy sources to tested models and dashboards that are understo
 - 🧱 **CPP Digital** — started a data practice from zero: PostgreSQL + dbt + Python + Docker, ~30 data tests, 5 data products, 7 Claude Code skills for BI delivery
 - 🏆 **1st place** in a Netflix Power BI challenge (Brazilian data community)
 
-**Portfolio:** [gomes-data-engineer.github.io](https://gomes-data-engineer.github.io) · [versão em português](https://gomes-data-engineer.github.io/pt/)
+#### Featured project
+**[FinBot](https://github.com/Gomes-data-engineer/finbot)**: a personal-finance app (Telegram + Gemini) feeding a separate analytics platform. Incremental Python ingestion → Bronze / Silver / Gold in **dbt** (DuckDB + Postgres) → BI, orchestrated by **Airflow 3**, with data quality tests and a CI gate. Runs on synthetic data.<br>
+[Repository](https://github.com/Gomes-data-engineer/finbot) · [dbt docs and lineage](https://gomes-data-engineer.github.io/finbot/)
+
+#### Links
+**Portfolio:** [gomes-data-engineer.github.io](https://gomes-data-engineer.github.io) · [versão em português](https://gomes-data-engineer.github.io/pt/)<br>
 **LinkedIn:** [vitorgomesbusiness](https://www.linkedin.com/in/vitorgomesbusiness)
 
 #### Toolbox
 `SQL` `dbt` `PostgreSQL` `SQL Server` `MySQL` `Python` `Pandas` `Power BI` `DAX` `Figma` `AWS S3` `Lambda` `Terraform` `Microsoft Fabric` `MongoDB` `Docker` `Git` `Claude Code` `Gemini`
 
-Now building: `Databricks` `PySpark` `Airflow`
+Learning in personal projects: `Airflow` (used in FinBot) `Databricks` `PySpark`
